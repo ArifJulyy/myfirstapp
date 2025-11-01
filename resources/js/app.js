@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 document.addEventListener("DOMContentLoaded", function () {
     particlesJS("particles-js", {
         particles: {
@@ -45,3 +46,6 @@ document.addEventListener("DOMContentLoaded", function () {
         retina_detect: true,
     });
 });
+=======
+require('./bootstrap');
+>>>>>>> 4c9f756 (initial project)

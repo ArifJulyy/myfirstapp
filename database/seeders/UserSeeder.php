@@ -3,11 +3,15 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+<<<<<<< HEAD
 use Illuminate\Support\Facades\Hash; 
+=======
+>>>>>>> 4c9f756 (initial project)
 use App\Models\User;
 
 class UserSeeder extends Seeder
 {
+<<<<<<< HEAD
     public function run(): void
     {
         $users = [
@@ -31,3 +35,29 @@ class UserSeeder extends Seeder
         }
     }
 }
+=======
+    /**
+     * Run the database seeds.
+     *
+     * @return void
+     */
+    public function run()
+    {
+        // Insert beberapa user untuk testing
+        User::create([
+            'user' => 'admin',
+            'password' => '12345',
+        ]);
+
+        User::create([
+            'user' => 'arif',
+            'password' => '090923',
+        ]);
+
+        User::create([
+            'user' => 'jane',
+            'password' => 'secret',
+        ]);
+    }
+}
+>>>>>>> 4c9f756 (initial project)

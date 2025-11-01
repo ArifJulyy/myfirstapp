@@ -40,6 +40,15 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+<<<<<<< HEAD
+=======
+
+        'api' => [
+            'driver' => 'jwt',
+            'provider' => 'users',
+            'hash' => false,
+        ],
+>>>>>>> 4c9f756 (initial project)
     ],
 
     /*
@@ -108,4 +117,8 @@ return [
 
     'password_timeout' => 10800,
 
+<<<<<<< HEAD
 ];
+=======
+];
+>>>>>>> 4c9f756 (initial project)
